@@ -1,0 +1,63 @@
+/* ===== Global Reset & Body ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #74b9ff, #a29bfe);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ===== Main App Container ===== */
+.app-container {
+  width: 100%;
+  max-width: 900px;
+  background: #ffffff;
+  padding: 25px 30px;
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* ===== App Title ===== */
+.app-title {
+  text-align: center;
+  font-size: 28px;
+  font-weight: 700;
+  color: #0984e3;
+  margin-bottom: 20px;
+  letter-spacing: 0.5px;
+  border-bottom: 2px solid black;
+}
+
+/* ===== Dashboard ===== */
+.dashboard {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.dashboard div {
+  background: linear-gradient(135deg, #0984e3, #6c5ce7);
+  color: #ffffff;
+  padding: 10px 22px;
+  border-radius: 25px;
+  font-size: 15px;
+  font-weight: 600;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* ===== Smooth UI Feel ===== */
+.app-container,
+.dashboard div {
+  transition: all 0.3s ease-in-out;
+}
+
+.dashboard div:hover {
+  transform: translateY(-2px);
+}

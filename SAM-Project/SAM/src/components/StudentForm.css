@@ -1,0 +1,81 @@
+/* ===== Form Wrapper ===== */
+.form-container {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 12px;
+  align-items: center;
+  width: 100%;
+}
+
+/* ===== Input Field ===== */
+.form-container input {
+  flex: 1;
+  padding: 11px 14px;
+  border-radius: 10px;
+  border: 1.5px solid #dcdde1;
+  font-size: 15px;
+  outline: none;
+  transition: border 0.2s ease, box-shadow 0.2s ease;
+}
+
+.form-container input::placeholder {
+  color: #95a5a6;
+}
+
+/* Focus Effect */
+.form-container input:focus {
+  border-color: #6c5ce7;
+  box-shadow: 0 0 0 3px rgba(108, 92, 231, 0.15);
+}
+
+/* ===== Add Button ===== */
+.form-container button {
+  padding: 11px 22px;
+  border: none;
+  border-radius: 22px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  color: #ffffff;
+  background: linear-gradient(135deg, #00b894, #55efc4);
+  transition: transform 0.15s ease, box-shadow 0.15s ease,
+    background 0.2s ease;
+}
+
+/* Hover + Active */
+.form-container button:hover {
+  box-shadow: 0 5px 12px rgba(0, 0, 0, 0.2);
+}
+
+.form-container button:active {
+  transform: scale(0.96);
+}
+
+/* ===== Error Message ===== */
+.error-text {
+  margin-top: 6px;
+  margin-left: 4px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #d63031;
+  animation: shake 0.2s ease-in-out 2;
+}
+
+/* ===== Small Error Shake Animation ===== */
+@keyframes shake {
+  0% {
+    transform: translateX(0);
+  }
+  25% {
+    transform: translateX(-3px);
+  }
+  50% {
+    transform: translateX(3px);
+  }
+  75% {
+    transform: translateX(-2px);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}

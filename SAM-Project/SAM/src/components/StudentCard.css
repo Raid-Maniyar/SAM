@@ -1,0 +1,100 @@
+/* ===== Student Card Main Box ===== */
+.student-card {
+  background: linear-gradient(135deg, #f8f9ff, #eef2ff);
+  border-radius: 14px;
+  padding: 16px 18px;
+  margin-bottom: 14px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.student-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.12);
+}
+
+/* ===== Header ===== */
+.student-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.student-name {
+  font-size: 18px;
+  font-weight: 700;
+  color: #2d3436;
+}
+
+/* ===== Buttons Area ===== */
+.button-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+/* ===== Base Button Style ===== */
+.button-group button {
+  padding: 7px 14px;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  color: #ffffff;
+  transition: transform 0.15s ease, box-shadow 0.15s ease,
+    background 0.15s ease;
+}
+
+.button-group button:active {
+  transform: scale(0.96);
+}
+
+/* ===== Individual Button Colors ===== */
+.btn-toggle {
+  background: linear-gradient(135deg, #0984e3, #74b9ff);
+}
+
+.btn-delete {
+  background: linear-gradient(135deg, #d63031, #ff7675);
+}
+
+.btn-present {
+  background: linear-gradient(135deg, #00b894, #55efc4);
+}
+
+.btn-absent {
+  background: linear-gradient(135deg, #f39c12, #fdcb6e);
+}
+
+.button-group button:hover {
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* ===== Details Box ===== */
+.details-box {
+  margin-top: 12px;
+  padding: 10px 12px;
+  background: #ffffff;
+  border-radius: 10px;
+  border-left: 5px solid #6c5ce7;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+.details-box p {
+  font-size: 14px;
+  color: #2d3436;
+  font-weight: 600;
+}
+
+/* ===== Status Colors ===== */
+.status-present {
+  color: #00b894;
+  font-weight: 700;
+}
+
+.status-absent {
+  color: #d63031;
+  font-weight: 700;
+}
